@@ -42,7 +42,6 @@ The core challenge of this dataset is the combination of severe class imbalance 
 .
 ├── retina_common.py              # Shared utilities (dataset, EMA, ordinal loss, TTA, threshold tuning, schedulers)
 ├── circle_crop_resize_filter_V2.ipynb   # Preprocessing pipeline (run once on the raw EyePACS images)
-│
 ├── ownModel.py                   # Custom CNN baseline with CrossEntropyLoss
 ├── train_single.py               # EfficientNet-B4, 1 GPU
 ├── train_dual.py                 # EffNet-B4 + Swin-T, 2 GPUs
